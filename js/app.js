@@ -650,12 +650,6 @@ function animate(){
 }
 animate()
 
-// Each seam uses the two materials and typography of the navigation curtain.
-const curtain=document.createElement('div')
-curtain.className='scroll-curtain'
-curtain.setAttribute('aria-hidden','true')
-curtain.innerHTML='<div class="veil-gold"></div><div class="veil-onyx"></div><span class="veil-title"></span>'
-document.body.append(curtain)
 // Touch and wheel particles share the same animation loop.
 let wheelMode=false, touchMode=false, lastY=scrollY, travel=0, frame=0, lastTime=0, until=0
 const glass=document.createElement('div')
@@ -718,7 +712,6 @@ function onWheel(ev){
  if(ev.ctrlKey||!ev.deltaY||abs(ev.deltaY)<abs(ev.deltaX)||reduce.matches)return
  touchMode=false
  wheelMode=true
- curtain.hidden=true
 }
 function resetMode(ev){
  touchMode=ev.type==="touchstart"||ev.pointerType==="touch"
@@ -742,40 +735,22 @@ window.addEventListener('scroll',()=>{
    frame=requestAnimationFrame(fall)
  }
 },{passive:true})
-const boundaries=$$('.view').map(view=>({
- view, sections:$$(':scope > section:not(.masthead)',view).map(section=>({
-  section,label:$('.label',section)?.textContent.trim()||DATA.routes[view.dataset.view].label
- }))
-}))
 function syncScroll(){
- const current=boundaries.find(item=>item.view.classList.contains('is-active'))
- if(reduce.matches||!current){
-  curtain.hidden=true
-  u=0;draw();return
+ if(state.route!=='home')return
+ if(reduce.matches){
+  u=0
+  hero.style.removeProperty('--hero-fade')
+  draw()
+  return
  }
  const H=innerHeight
- if(current.view.dataset.view==='home'){
-  const last=u
-  u=Math.max(0,Math.min(1,(H-scene.getBoundingClientRect().bottom)/(H*.72)+1))
-  if(u===1&&last!==1)draw()
-  hero.style.setProperty('--hero-fade',1-smooth(u,.42,1)*.48)
- }
- if(wheelMode){curtain.hidden=true;return}
- const nearest=current.sections.map(({section,label})=>({y:section.getBoundingClientRect().top,label})).find(({y})=>y>0&&y<H)
- curtain.hidden=!nearest
- if(!nearest)return
- const {y,label}=nearest,progress=1-y/H
- const depth=sin(PI*progress)**2
- curtain.style.transform='translate3d(0,'+y+'px,0)'
- curtain.style.setProperty('--depth',depth)
- curtain.style.setProperty('--shift',((progress-.5)*12)+'vh')
- if(curtain.lastChild.textContent!==label)curtain.lastChild.textContent=label
+ const last=u
+ u=Math.max(0,Math.min(1,(H-scene.getBoundingClientRect().bottom)/(H*.72)+1))
+ if(u===1&&last!==1)draw()
+ hero.style.setProperty('--hero-fade',1-smooth(u,.42,1)*.48)
 }
-let pending=false,restTimer
+let pending=false
 function queueSync(){
- clearTimeout(restTimer)
- curtain.classList.remove('rest')
- restTimer=setTimeout(()=>curtain.classList.add('rest'),340)
  if(pending)return
  pending=true
  requestAnimationFrame(()=>{pending=false;syncScroll()})

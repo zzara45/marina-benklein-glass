@@ -1306,17 +1306,11 @@ body:not(.is-locked){overflow-x:clip}
  .hero__dots{position:static}
  .hero__actions{margin-top:12px}
 }
-.scroll-curtain{position:fixed;inset:0 0 auto;height:0;pointer-events:none;z-index:15;opacity:var(--depth,0)}
-.scroll-curtain>div{position:absolute;inset:-28vh 0 auto;height:56vh;mask-image:linear-gradient(transparent,#000 38%,#000 62%,transparent)}
-.scroll-curtain .veil-gold{transform:translateY(var(--shift));opacity:.8}
-.scroll-curtain .veil-title{position:absolute;top:0;left:0;width:100%;text-align:center;transform:translateY(-50%);opacity:var(--depth);font-size:min(4vw,48px)}
 @media(prefers-reduced-motion:no-preference){
  .orb-scene:after{content:"";display:block;height:72vh}
  .hero{position:sticky;top:var(--pin,0)}
 }
-@media(prefers-reduced-motion:reduce){.scroll-curtain{display:none}.hero__inner{opacity:1}}
-.scroll-curtain{transition:opacity .15s ease-out}
-.scroll-curtain.rest{opacity:0;transition-duration:.55s}
+@media(prefers-reduced-motion:reduce){.hero__inner{opacity:1}}
 @media(max-width:900px) and (max-aspect-ratio:20/17){
  .hero__actions a{font-size:clamp(9px,2.4vw,12px);letter-spacing:.08em;padding-inline:10px}
  .hero .hero__desc{max-width:38ch}
