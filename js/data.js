@@ -31,8 +31,8 @@ window.MARINA_DATA = {
       titleTop: 'История двоих,',
       titleAccent: 'живая и честная',
       desc: 'Собираю сценарий из ваших настоящих историй, знакомлю обе семьи в первые минуты и оставляю место главному танцу.',
-      image: 'assets/dance.webp',
-      tag: 'Первый танец'
+      image: 'assets/skyline.webp',
+      tag: 'Ресторан с видом на город'
     },
     {
       index: '03',
@@ -40,8 +40,8 @@ window.MARINA_DATA = {
       titleTop: 'От первого тоста',
       titleAccent: 'до финального трека',
       desc: 'Живой темп, тонкий юмор и музыкальный финал, в котором хочется остаться до рассвета.',
-      image: 'assets/party2.webp',
-      tag: 'Кульминация вечера'
+      image: 'assets/celebration.webp',
+      tag: 'Праздничный стол со свечами'
     },
     {
       index: '04',
@@ -49,8 +49,8 @@ window.MARINA_DATA = {
       titleTop: 'Каждый аккорд',
       titleAccent: 'в нужную секунду',
       desc: 'Камерные концерты, письма за роялем и сюрпризы, о которых вы узнаете вместе с гостями.',
-      image: 'assets/piano.webp',
-      tag: 'Живая музыка'
+      image: 'assets/salon.webp',
+      tag: 'Зал с роялем'
     }
   ],
 
