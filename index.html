@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Марина Бенкляйн — Частные события и свадьбы</title>
+  <meta name="description" content="Режиссура и ведение свадеб, частных праздников, семейных юбилеев и корпоративов в Москве и Подмосковье.">
+  <meta property="og:title" content="Марина Бенкляйн — Частные события и свадьбы">
+  <meta property="og:description" content="Вечера, которые помнят по голосам. Москва и МО.">
+  <meta property="og:image" content="assets/table.webp">
+  <meta name="theme-color" content="#0b0908">
+  <link rel="preload" as="image" href="assets/table.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Tenor+Sans&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Double Curtain Page Transition -->
+  <div id="veil" class="transition-veil" aria-hidden="true">
+    <div class="veil-layer veil-gold"></div>
+    <div class="veil-layer veil-onyx"></div>
+    <span id="veil-title" class="veil-title"></span>
+  </div>
+
+  <!-- Scroll Progress Button -->
+  <button id="scroll-top" class="scroll-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="23"/></svg>
+    <span>↑</span>
+  </button>
+
+  <!-- Floating Glass Header -->
+  <header id="header" class="header">
+    <a href="#/" data-nav="home" class="brand" aria-label="На главную">
+      <span class="brand__mark">M</span>
+      <span>Марина Бенкляйн</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Меню">
+      <a href="#/" data-nav="home">Главная</a>
+      <a href="#/formats" data-nav="formats">Форматы</a>
+      <a href="#/portfolio" data-nav="portfolio">Портфолио</a>
+      <a href="#/about" data-nav="about">Философия</a>
+      <a href="#/video" data-nav="video">Видео</a>
+    </nav>
+
+    <div class="header__right">
+      <a href="#/brief" data-nav="brief" class="header__cta">Обсудить событие ↗</a>
+      <button id="burger" class="burger" type="button" aria-expanded="false" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div id="drawer" class="drawer">
+    <nav>
+      <a href="#/" data-nav="home"><span>01</span>Главная</a>
+      <a href="#/formats" data-nav="formats"><span>02</span>Форматы</a>
+      <a href="#/portfolio" data-nav="portfolio"><span>03</span>Портфолио</a>
+      <a href="#/about" data-nav="about"><span>04</span>Философия</a>
+      <a href="#/video" data-nav="video"><span>05</span>Видео</a>
+      <a href="#/brief" data-nav="brief"><span>06</span>Заявка</a>
+    </nav>
+    <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(246,241,234,0.58);">
+      Москва и Московская область · Частные события и свадьбы
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= PAGE 1: HOME ================= -->
+    <div class="view is-active" data-view="home">
+      <div class="orb-scene"><section class="hero" id="hero">
+        <div id="hero-slides" class="hero__slides"></div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <canvas id="globe" aria-label="Вращайте шар и выбирайте фотографии, чтобы открыть истории"></canvas><div class="hero__frame" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <div>
+            <span id="hero-eyebrow" class="label"></span>
+            <h1 id="hero-title" class="h-hero" style="margin-top:20px;"></h1>
+            <p id="hero-desc" class="hero__desc"></p>
+            <div class="hero__actions">
+              <a href="#/brief" data-nav="brief" class="btn btn-gold">Обсудить вечер ↗</a>
+              <a href="#/formats" data-nav="formats" class="btn btn-outline-light">Смотреть форматы</a>
+            </div>
+          </div>
+
+          <div class="hero__side">
+            <button id="hero-preview" type="button" class="hero__preview" data-cursor="Идея">
+              <img id="preview-img" src="assets/table.webp" alt="">
+              <div>
+                <small id="preview-tag">Атмосфера ужина</small>
+                <strong id="preview-next">Следующий кадр →</strong>
+              </div>
+            </button>
+            <div id="hero-dots" class="hero__dots" aria-label="Переключение кадров"></div>
+          </div>
+        </div>
+      </section></div>
+
+      <!-- Infinite Luxury Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Свадьбы <i></i> Частные ужины <i></i> Семейные юбилеи <i></i> Корпоративы <i></i> Шоу-программы <i></i> Москва и МО <i></i></span>
+          <span>Свадьбы <i></i> Частные ужины <i></i> Семейные юбилеи <i></i> Корпоративы <i></i> Шоу-программы <i></i> Москва и МО <i></i></span>
+        </div>
+      </div>
+
+      <!-- Editorial Statement -->
+      <section class="section on-light">
+        <div class="container">
+          <div class="statement reveal">
+            <div><span class="label">Подход</span></div>
+            <div>
+              <h2 class="statement__quote">
+                В центре вечера — <em>ваши люди</em>. Кто рассмешит зал одной фразой? Какую песню подхватят три поколения за одним столом?
+              </h2>
+              <div class="statement__foot">
+                <p class="lead" style="color:var(--ink-soft);">
+                  На первой встрече расспрашиваю о тех, кого вы приглашаете. Из этих разговоров рождаются и сценарий, и сюрпризы, о которых вы узнаете вместе с гостями.
+                </p>
+                <a href="#/about" data-nav="about" class="u-link">Философия работы ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento Formats Lookbook -->
+      <section class="section on-travertine">
+        <div class="container">
+          <div class="reveal" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px;">
+            <div>
+              <span class="label">Форматы событий</span>
+              <h2 class="h-xl" style="margin-top:16px;">Какой у вас <em>повод?</em></h2>
+            </div>
+            <a href="#/formats" data-nav="formats" class="u-link">Открыть все детали ↗</a>
+          </div>
+          <div id="bento-formats" class="bento"></div>
+        </div>
+      </section>
+
+      <!-- Horizontal Filmstrip -->
+      <section class="section on-smoke">
+        <div class="container filmstrip-head reveal">
+          <div>
+            <span class="label">Галерея атмосферы</span>
+            <h2 class="h-xl" style="margin-top:16px;">Мгновения <em>вечера</em></h2>
+          </div>
+          <a href="#/portfolio" data-nav="portfolio" class="u-link" style="color:var(--gold-bright);">Истории и идеи ↗</a>
+        </div>
+        <div id="filmstrip" class="filmstrip"></div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="section on-light">
+        <div class="container">
+          <div class="reveal">
+            <span class="label">Как мы работаем</span>
+            <h2 class="h-xl" style="margin-top:16px;">От первой идеи<br><em>до финала</em></h2>
+          </div>
+          <div id="process-grid" class="process-grid"></div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="cta-banner on-dark">
+        <div class="cta-banner__bg" aria-hidden="true"></div>
+        <div class="container cta-banner__inner reveal">
+          <span class="label">Бриф для знакомства</span>
+          <h2 class="h-xl" style="margin-top:18px;">Расскажите<br><em>о вашем дне</em></h2>
+          <p class="lead">Соберите короткую заметку о празднике за минуту — сохраните её на устройство или скопируйте в сообщение.</p>
+          <a href="#/brief" data-nav="brief" class="btn btn-gold">Заполнить бриф ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 2: FORMATS ================= -->
+    <div class="view on-light" data-view="formats">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Форматы событий</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Какой у вас<br><em>повод?</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Выберите формат, чтобы посмотреть ключевые акценты, фотографии и сразу перейти к заполнению брифа.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container formats-layout">
+          <figure id="formats-media" class="formats-media" style="margin:0;"></figure>
+          <div id="formats-acc"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 3: PORTFOLIO / STORIES ================= -->
+    <div class="view on-dark" data-view="portfolio">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Авторские идеи</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Истории, которые<br><em>остаются</em></h1>
+            <p class="lead" style="color:var(--light-soft);">Пять сценариев и приёмов из практики. Нажмите на любую карточку, чтобы открыть её в полноэкранном альбоме.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div id="stories-list" class="stories-list"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 4: ABOUT & FAQ ================= -->
+    <div class="view on-light" data-view="about">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Марина Бенкляйн · Москва и МО</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">В центре<br><em>ваши люди</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Праздники, в которых неловкие конкурсы заменены настоящими историями, живой музыкой и тёплым юмором.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container about-grid">
+          <div class="about-photos reveal">
+            <img class="about-photos__big" src="assets/piano.webp" alt="Музыкант за роялем">
+            <img class="about-photos__small" src="assets/letter.webp" alt="Приглашение с сургучной печатью">
+          </div>
+          <div class="reveal d1">
+            <span class="label">Философия</span>
+            <h2 class="h-md" style="margin:18px 0 22px;">Режиссура живого вечера без шаблонов</h2>
+            <p class="lead" style="color:var(--ink-soft);margin-bottom:20px;">Кто рассмешит весь зал одной фразой? Какую песню подхватят три поколения за одним столом?</p>
+            <p style="color:var(--ink-soft);max-width:46ch;margin:0 0 32px;">Я организую и веду праздники. На первой встрече расспрашиваю о людях, которых вы приглашаете. Из этих разговоров рождаются и сценарий, и сюрпризы, о которых вы узнаете вместе с гостями.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;">
+              <a href="#/brief" data-nav="brief" class="btn btn-dark">Обсудить событие ↗</a>
+              <a href="#/video" data-nav="video" class="btn btn-outline-dark">Смотреть видео</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section on-travertine">
+        <div class="container faq-grid">
+          <div>
+            <span class="label">Вопросы</span>
+            <h2 class="h-xl" style="margin-top:16px;">Перед<br><em>встречей</em></h2>
+          </div>
+          <div id="faq-items" class="faq-items"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 5: VIDEO ================= -->
+    <div class="view on-dark" data-view="video">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Видеореференсы · Celebrate It</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Праздник<br><em>в кадре</em></h1>
+            <p class="lead" style="color:var(--light-soft);">Свет, эмоции и финальные танцы. Источник видео: <a href="https://celebrateitnow.com/" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid;">Celebrate It ↗</a></p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div id="video-grid" class="video-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 6: BRIEF ================= -->
+    <div class="view on-light" data-view="brief">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Бриф для знакомства</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Расскажите<br><em>о вашем дне</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Выберите формат и опишите атмосферу — карточка справа обновляется мгновенно. Всё сохраняется локально в браузере.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container brief-grid">
+          <form id="brief-form" class="brief-form">
+            <div>
+              <span class="field-label">Какой у вас повод?</span>
+              <div id="occasion-pills" class="pills"></div>
+            </div>
+            <div>
+              <span class="field-label">Чем помочь?</span>
+              <div id="service-pills" class="pills"></div>
+            </div>
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="b-date">Дата и город</label>
+                <input id="b-date" required placeholder="14 июня · Москва">
+              </div>
+              <div>
+                <label class="field-label" for="b-guests">Сколько гостей?</label>
+                <input id="b-guests" required min="1" type="number" placeholder="60">
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="b-wishes">Что особенно важно?</label>
+              <textarea id="b-wishes" rows="3" placeholder="Атмосфера, любимые традиции, музыка…"></textarea>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+              <button type="submit" class="btn btn-dark">Скачать бриф ↓</button>
+              <button id="b-copy" type="button" class="btn btn-outline-dark">Скопировать текст</button>
+              <button id="b-reset" type="button" class="u-link" style="margin-left:auto;">Очистить</button>
+            </div>
+          </form>
+
+          <aside class="invite-card">
+            <div class="invite-card__seal">M</div>
+            <span class="label">Приглашение к разговору</span>
+            <dl>
+              <div><dt>Повод</dt><dd id="c-occasion">—</dd></div>
+              <div><dt>Формат помощи</dt><dd id="c-service">—</dd></div>
+              <div><dt>Дата и город</dt><dd id="c-date">Пока не указано</dd></div>
+              <div><dt>Гостей</dt><dd id="c-guests">Пока не указано</dd></div>
+            </dl>
+            <div id="c-ideas-box" style="margin-top:20px;padding-top:16px;border-top:1px solid var(--hair-dark);" hidden>
+              <span class="field-label" style="margin-bottom:6px;">Выбранные идеи</span>
+              <div id="c-ideas" class="chips"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#/" data-nav="home" class="brand">
+          <span class="brand__mark">M</span>
+          <span>Марина Бенкляйн</span>
+        </a>
+        <nav class="footer__nav">
+          <a href="#/formats" data-nav="formats">Форматы</a>
+          <a href="#/portfolio" data-nav="portfolio">Портфолио</a>
+          <a href="#/about" data-nav="about">Философия</a>
+          <a href="#/video" data-nav="video">Видео</a>
+          <a href="#/brief" data-nav="brief">Заявка</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>Москва и Московская область · Частные события и свадьбы</span>
+        <a href="#/" data-nav="home">В начало ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Story Modal -->
+  <dialog id="story-modal">
+    <img id="sm-img" alt="">
+    <button id="sm-close" class="modal-x" type="button" aria-label="Закрыть">×</button>
+    <div class="modal-body">
+      <span id="sm-cat" class="label"></span>
+      <h2 id="sm-title"></h2>
+      <p id="sm-text"></p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <button id="sm-prev" class="btn btn-outline-light" type="button">← Назад</button>
+        <button id="sm-next" class="btn btn-outline-light" type="button">Далее →</button>
+        <button id="sm-take" class="btn btn-gold" type="button">Добавить в бриф ↗</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Video Modal -->
+  <dialog id="video-modal">
+    <div class="video-modal__bar">
+      <a id="vm-link" target="_blank" rel="noopener">Открыть в Kinescope ↗</a>
+      <button id="vm-close" class="btn btn-outline-light" type="button" style="padding:8px 16px;">Закрыть ×</button>
+    </div>
+    <div id="video-frame"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
