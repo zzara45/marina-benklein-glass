@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const DATA = window.MARINA_DATA;
+  const DATA = window.BRULEE_DATA;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -458,7 +458,8 @@
     }));
   }
   const briefText = () => [
-    'Бриф для знакомства · Марина Бенкляйн',
+    'Бриф для знакомства · Брюле́',
+    'WhatsApp · https://wa.me/79255330128',
     `Повод: ${state.brief.occasion}`,
     `Помощь: ${state.brief.service}`,
     `Дата и город: ${state.brief.date || '—'}`,
@@ -476,7 +477,7 @@
   $('#brief-form').addEventListener('submit', (e) => {
     e.preventDefault();
     const a = document.createElement('a');
-    a.download = 'Marina-brief.txt';
+    a.download = 'Brulee-brief.txt';
     a.href = URL.createObjectURL(new Blob([briefText()], { type: 'text/plain;charset=utf-8' }));
     a.click();
     toast('Бриф скачан');

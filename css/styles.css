@@ -335,29 +335,11 @@ summary { cursor: pointer; }
   border-bottom-color: var(--hair-dark);
 }
 
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--font-display);
-  font-size: clamp(16px, 1.3vw, 20px);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-.brand__mark {
-  width: 34px; height: 34px;
-  border-radius: 50%;
-  border: 1px solid currentColor;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 16px;
-  letter-spacing: 0;
-  opacity: 0.85;
-}
-
+.brand {display:inline-flex;align-items:center;min-height:44px;flex-shrink:0}
+.brand svg {display:block;width:clamp(110px,10.5vw,142px);height:auto}
+.agency-contacts {display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding-top:24px;font-size:14px}
+.agency-contacts a:first-child {font:normal clamp(23px,2.1vw,34px)/1.4 var(--font-display)}
+.agency-contacts a:hover {color:var(--gold-bright)}
 .nav-links {
   display: flex;
   align-items: center;
@@ -1177,14 +1159,8 @@ summary { cursor: pointer; }
   box-shadow: 0 28px 70px rgba(26, 21, 18, 0.08);
   border-radius: 3px;
 }
-.invite-card__seal {
-  width: 48px; height: 48px; border-radius: 50%;
-  background: linear-gradient(135deg, #ebd2a7, #a67e48);
-  color: var(--onyx);
-  display: grid; place-items: center;
-  font-family: var(--font-serif); font-style: italic; font-size: 22px;
-  margin-bottom: 22px;
-}
+.invite-card__seal {width:86px;height:86px;border-radius:50%;background:#f1ebe6;color:#745942;display:grid;place-items:center;margin-bottom:22px}
+.invite-card__seal svg {width:60px}
 .invite-card dl { margin: 22px 0 0; display: grid; gap: 16px; }
 .invite-card dt { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-soft); }
 .invite-card dd { margin: 2px 0 0; font-family: var(--font-serif); font-size: 22px; }
